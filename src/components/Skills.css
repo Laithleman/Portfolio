@@ -1,0 +1,101 @@
+.skills {
+  width: 100%;
+  padding: 100px 20px;
+}
+
+
+.skills-container {
+  max-width: 1000px;
+  margin: auto;
+}
+
+.skills-container h2 {
+  font-size: 36px;
+  margin-bottom: 40px;
+  color: #f0f0f0;
+}
+
+/* Grid */
+.skills-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+  gap: 20px;
+}
+
+/* Card */
+.skill-card {
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(181, 107, 255, 0.3);
+  padding: 25px 15px;
+
+  border-radius: 12px;
+  color: #ddd;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+
+  transition: transform 0.3s, box-shadow 0.3s, border 0.3s;
+}
+
+.skill-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 0 25px rgba(181, 107, 255, 0.45);
+  border-color: #b56bff;
+}
+
+/* ICON */
+.skill-icon {
+  font-size: 42px;
+  color: #ffffff;
+  margin-bottom: 10px;
+  transition: color 0.3s;
+}
+
+.skill-card:hover .skill-icon {
+  color: #b56bff;
+}
+
+/* NAME */
+.skill-card span {
+  font-size: 14px;
+  color: #ccc;
+}
+/* Certifications Grid */
+.cert-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 30px;
+  margin-top: 40px;
+}
+
+/* Certificate Card */
+.cert-card {
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(181, 107, 255, 0.35);
+  border-radius: 14px;
+  padding: 20px;
+
+  text-align: center;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.cert-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 0 30px rgba(181, 107, 255, 0.5);
+}
+
+/* Certificate Image */
+.cert-card img {
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+  margin-bottom: 15px;
+}
+
+/* Certificate Title */
+.cert-card p {
+  font-size: 15px;
+  color: #c6dd19;
+}

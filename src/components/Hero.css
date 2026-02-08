@@ -1,0 +1,77 @@
+.hero {
+  width: 100%;
+  min-height: calc(100vh - 70px);
+  display: flex;
+  align-items: center;
+
+}
+
+.hero-container {
+  max-width: 1200px;
+  margin: auto;
+  padding: 40px 20px;
+
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 40px;
+}
+
+/* Text */
+.hero-text h1 {
+  font-size: 48px;
+  margin-bottom: 10px;
+  margin-right: 40px;
+}
+
+.hero-text h1 span {
+  color: #b56bff;
+}
+
+
+
+.hero-image-box {
+  width: 420px;
+  background: transparent;
+
+  border: none;
+  border-radius: 0;
+  overflow: visible;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.hero-image-box img {
+  width: 100%;
+  height: auto;
+  display: block;
+
+  filter: drop-shadow(0 0 30px rgba(181, 107, 255, 0.35));
+}
+
+
+/* FIRST LINE (ROLE) */
+.type-text::first-line {
+  color: #aebd5a; 
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.type-text {
+  margin-top: 20px;
+
+  display: block;          
+  white-space: pre-line;  
+
+  line-height: 1.6;
+  font-size: 22px;
+  color: #ffcc00;
+}
+
+
+/* NAME COLOR */
+.name {
+  color: #b56bff;
+}

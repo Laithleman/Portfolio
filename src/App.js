@@ -1,24 +1,31 @@
-import logo from './logo.svg';
-import './App.css';
+import { useState } from 'react';
+import { BrowserRouter as Router, Routes, Route } from 'react-router-dom';
+import './styles/responsive.css';
+
+import Navbar from './components/Navbar';
+import Home from './pages/Home';
+import ProjectsPage from './pages/projectsPage';
+import AboutPage from './pages/AboutPage';
+import CVPage from './pages/CVPage';
 
 function App() {
+  const [lang, setLang] = useState('en');
+
+  const toggleLang = () => {
+    setLang((prev) => (prev === 'en' ? 'de' : 'en'));
+  };
+
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
-    </div>
+    <Router>
+      <Navbar lang={lang} toggleLang={toggleLang} />
+
+      <Routes>
+        <Route path="/" element={<Home lang={lang} />} />
+        <Route path="/about" element={<AboutPage lang={lang} />} />
+        <Route path="/projects" element={<ProjectsPage />} />
+        <Route path="/cv" element={<CVPage />} />
+      </Routes>
+    </Router>
   );
 }
 

@@ -1,0 +1,94 @@
+/* ===============================
+   MOBILE FIRST FIX (IMPORTANT)
+================================ */
+
+/* Tablets + Mobile */
+@media (max-width: 992px) {
+  section {
+    padding: 70px 18px !important;
+  }
+
+  h1 {
+    font-size: 34px !important;
+    line-height: 1.2;
+  }
+
+  h2 {
+    font-size: 26px !important;
+  }
+
+  h3 {
+    font-size: 20px !important;
+  }
+}
+
+/* REAL MOBILE FIX */
+@media (max-width: 768px) {
+
+  /* 🔁 CHANGE LAYOUT FLOW */
+  .hero-container,
+  .hero2-container,
+  .about-container {
+    display: flex !important;
+    flex-direction: column-reverse;
+    align-items: center;
+    text-align: center;
+    gap: 28px;
+  }
+
+  /* GRID → REAL MOBILE */
+  .projects-grid,
+  .skills-grid {
+    display: grid !important;
+    grid-template-columns: 1fr !important;
+    gap: 22px;
+  }
+
+  /* IMAGES */
+  img {
+    max-width: 88%;
+    height: auto;
+  }
+
+  /* TEXT */
+  p {
+    font-size: 15px !important;
+    line-height: 1.7;
+  }
+
+  /* BUTTONS (TOUCH FRIENDLY) */
+  a,
+  button {
+    width: 100%;
+    padding: 14px 18px;
+    font-size: 15px;
+  }
+
+  /* REMOVE USELESS SPACE */
+  br {
+    display: none;
+  }
+}
+
+/* SMALL PHONES */
+@media (max-width: 480px) {
+  section {
+    padding: 55px 14px !important;
+  }
+
+  h1 {
+    font-size: 26px !important;
+  }
+
+  h2 {
+    font-size: 21px !important;
+  }
+
+  p {
+    font-size: 14px !important;
+  }
+
+  img {
+    max-width: 92%;
+  }
+}

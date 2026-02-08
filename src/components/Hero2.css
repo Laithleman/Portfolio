@@ -1,0 +1,54 @@
+.hero2 {
+  padding: 0px 0;
+}
+
+
+.hero2-container {
+  max-width: 1200px;
+  margin: auto;
+  padding: 40px 20px;
+
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 40px;
+}
+
+/* Text */
+.hero2-text h1 {
+  font-size: 48px;
+  margin-bottom: 10px;
+}
+
+.hero2-text h4 span {
+  color: #b56bff;
+}
+
+
+
+
+
+
+/* Image */
+.hero2-image {
+  display: flex;
+  justify-content: center;
+}
+
+.image-placeholder {
+  width: 300px;
+  height: 300px;
+
+  border: none;        
+  border-radius: 0;   
+  overflow: visible;   
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.image-placeholder img {
+  filter: drop-shadow(0 0 30px rgba(181, 107, 255, 0.35));
+}
+
